@@ -1,0 +1,341 @@
+{
+  "image_dir": "sample_input_images",
+  "user_prompt": "Cinematic wedding reel, slow and emotional, warm tones, minimal text",
+  "max_retries": 3,
+  "video_intent": {
+    "style_label": "cinematic",
+    "pacing": "slow",
+    "visual_style": "warm tones, low contrast, golden-hour grade",
+    "caption_tone": "minimal_elegant",
+    "transition_preference": "subtle",
+    "target_duration_seconds": 45,
+    "music_energy": "low",
+    "rationale": "Derived from prompt keywords mapping to the 'cinematic' style bucket."
+  },
+  "image_analyses": [
+    {
+      "image_id": "img_01_entrance",
+      "filepath": "sample_input_images\\img_01_entrance.jpg",
+      "caption": "img 01 entrance",
+      "dominant_emotion": "joyful",
+      "subjects": [
+        "venue",
+        "decor"
+      ],
+      "quality_score": 0.72,
+      "suggested_role": "supporting",
+      "notes": null
+    },
+    {
+      "image_id": "img_02_decor_detail",
+      "filepath": "sample_input_images\\img_02_decor_detail.jpg",
+      "caption": "img 02 decor detail",
+      "dominant_emotion": "joyful",
+      "subjects": [
+        "people"
+      ],
+      "quality_score": 0.62,
+      "suggested_role": "supporting",
+      "notes": null
+    },
+    {
+      "image_id": "img_03_couple_walk",
+      "filepath": "sample_input_images\\img_03_couple_walk.jpg",
+      "caption": "img 03 couple walk",
+      "dominant_emotion": "joyful",
+      "subjects": [
+        "decor"
+      ],
+      "quality_score": 0.66,
+      "suggested_role": "supporting",
+      "notes": null
+    },
+    {
+      "image_id": "img_04_ceremony_wide",
+      "filepath": "sample_input_images\\img_04_ceremony_wide.jpg",
+      "caption": "img 04 ceremony wide",
+      "dominant_emotion": "joyful",
+      "subjects": [
+        "couple"
+      ],
+      "quality_score": 0.64,
+      "suggested_role": "supporting",
+      "notes": null
+    },
+    {
+      "image_id": "img_05_vows_closeup",
+      "filepath": "sample_input_images\\img_05_vows_closeup.jpg",
+      "caption": "img 05 vows closeup",
+      "dominant_emotion": "tender",
+      "subjects": [
+        "decor",
+        "couple"
+      ],
+      "quality_score": 0.89,
+      "suggested_role": "hero",
+      "notes": null
+    },
+    {
+      "image_id": "img_06_ring_exchange",
+      "filepath": "sample_input_images\\img_06_ring_exchange.jpg",
+      "caption": "img 06 ring exchange",
+      "dominant_emotion": "tender",
+      "subjects": [
+        "decor",
+        "crowd"
+      ],
+      "quality_score": 0.92,
+      "suggested_role": "hero",
+      "notes": null
+    },
+    {
+      "image_id": "img_07_first_kiss",
+      "filepath": "sample_input_images\\img_07_first_kiss.jpg",
+      "caption": "img 07 first kiss",
+      "dominant_emotion": "tender",
+      "subjects": [
+        "couple",
+        "venue"
+      ],
+      "quality_score": 0.98,
+      "suggested_role": "hero",
+      "notes": null
+    },
+    {
+      "image_id": "img_08_crowd_cheer",
+      "filepath": "sample_input_images\\img_08_crowd_cheer.jpg",
+      "caption": "img 08 crowd cheer",
+      "dominant_emotion": "energetic",
+      "subjects": [
+        "crowd",
+        "couple",
+        "decor"
+      ],
+      "quality_score": 0.93,
+      "suggested_role": "hero",
+      "notes": null
+    },
+    {
+      "image_id": "img_09_dance_floor",
+      "filepath": "sample_input_images\\img_09_dance_floor.jpg",
+      "caption": "img 09 dance floor",
+      "dominant_emotion": "energetic",
+      "subjects": [
+        "people",
+        "decor",
+        "couple"
+      ],
+      "quality_score": 0.82,
+      "suggested_role": "hero",
+      "notes": null
+    },
+    {
+      "image_id": "img_10_candid_laugh",
+      "filepath": "sample_input_images\\img_10_candid_laugh.jpg",
+      "caption": "img 10 candid laugh",
+      "dominant_emotion": "energetic",
+      "subjects": [
+        "couple"
+      ],
+      "quality_score": 0.89,
+      "suggested_role": "hero",
+      "notes": null
+    },
+    {
+      "image_id": "img_11_blurry_reject",
+      "filepath": "sample_input_images\\img_11_blurry_reject.jpg",
+      "caption": "img 11 blurry reject",
+      "dominant_emotion": "neutral",
+      "subjects": [
+        "decor",
+        "venue"
+      ],
+      "quality_score": 0.23,
+      "suggested_role": "skip",
+      "notes": null
+    },
+    {
+      "image_id": "img_12_group_photo",
+      "filepath": "sample_input_images\\img_12_group_photo.jpg",
+      "caption": "img 12 group photo",
+      "dominant_emotion": "joyful",
+      "subjects": [
+        "decor",
+        "people"
+      ],
+      "quality_score": 0.79,
+      "suggested_role": "supporting",
+      "notes": null
+    }
+  ],
+  "selected_image_ids": [
+    "img_07_first_kiss",
+    "img_08_crowd_cheer",
+    "img_06_ring_exchange",
+    "img_05_vows_closeup",
+    "img_10_candid_laugh",
+    "img_09_dance_floor",
+    "img_12_group_photo",
+    "img_01_entrance",
+    "img_03_couple_walk",
+    "img_04_ceremony_wide"
+  ],
+  "storyboard": {
+    "scenes": [
+      {
+        "scene_id": "scene_01",
+        "image_id": "img_07_first_kiss",
+        "order": 0,
+        "start_time": 0.0,
+        "duration": 7.0,
+        "caption": "Img 07 First Kiss",
+        "transition_in": "cut",
+        "transition_out": "cut",
+        "camera_movement": "slow_zoom_in",
+        "narrative_beat": "arrival"
+      },
+      {
+        "scene_id": "scene_02",
+        "image_id": "img_08_crowd_cheer",
+        "order": 1,
+        "start_time": 7.0,
+        "duration": 7.0,
+        "caption": "Img 08 Crowd Cheer",
+        "transition_in": "fade",
+        "transition_out": "cut",
+        "camera_movement": "static",
+        "narrative_beat": "build"
+      },
+      {
+        "scene_id": "scene_03",
+        "image_id": "img_06_ring_exchange",
+        "order": 2,
+        "start_time": 14.0,
+        "duration": 7.0,
+        "caption": "Img 06 Ring Exchange",
+        "transition_in": "fade",
+        "transition_out": "cut",
+        "camera_movement": "slow_zoom_in",
+        "narrative_beat": "climax"
+      },
+      {
+        "scene_id": "scene_04",
+        "image_id": "img_05_vows_closeup",
+        "order": 3,
+        "start_time": 21.0,
+        "duration": 7.0,
+        "caption": "Img 05 Vows Closeup",
+        "transition_in": "cut",
+        "transition_out": "fade",
+        "camera_movement": "slow_zoom_out",
+        "narrative_beat": "release"
+      },
+      {
+        "scene_id": "scene_05",
+        "image_id": "img_10_candid_laugh",
+        "order": 4,
+        "start_time": 28.0,
+        "duration": 7.0,
+        "caption": "Img 10 Candid Laugh",
+        "transition_in": "cut",
+        "transition_out": "cut",
+        "camera_movement": "slow_zoom_out",
+        "narrative_beat": "resolution"
+      },
+      {
+        "scene_id": "scene_06",
+        "image_id": "img_09_dance_floor",
+        "order": 5,
+        "start_time": 35.0,
+        "duration": 7.0,
+        "caption": "Img 09 Dance Floor",
+        "transition_in": "fade",
+        "transition_out": "cut",
+        "camera_movement": "slow_zoom_out",
+        "narrative_beat": "epilogue"
+      },
+      {
+        "scene_id": "scene_07",
+        "image_id": "img_12_group_photo",
+        "order": 6,
+        "start_time": 42.0,
+        "duration": 5.0,
+        "caption": "Img 12 Group Photo",
+        "transition_in": "fade",
+        "transition_out": "cut",
+        "camera_movement": "slow_zoom_in",
+        "narrative_beat": "epilogue"
+      },
+      {
+        "scene_id": "scene_08",
+        "image_id": "img_01_entrance",
+        "order": 7,
+        "start_time": 47.0,
+        "duration": 5.0,
+        "caption": "Img 01 Entrance",
+        "transition_in": "fade",
+        "transition_out": "cut",
+        "camera_movement": "slow_zoom_in",
+        "narrative_beat": "epilogue"
+      },
+      {
+        "scene_id": "scene_09",
+        "image_id": "img_03_couple_walk",
+        "order": 8,
+        "start_time": 52.0,
+        "duration": 5.0,
+        "caption": "Img 03 Couple Walk",
+        "transition_in": "cut",
+        "transition_out": "fade",
+        "camera_movement": "slow_zoom_out",
+        "narrative_beat": "epilogue"
+      },
+      {
+        "scene_id": "scene_10",
+        "image_id": "img_04_ceremony_wide",
+        "order": 9,
+        "start_time": 57.0,
+        "duration": 5.0,
+        "caption": "Img 04 Ceremony Wide",
+        "transition_in": "cut",
+        "transition_out": "cut",
+        "camera_movement": "slow_zoom_in",
+        "narrative_beat": "epilogue"
+      }
+    ],
+    "total_duration": 62.0,
+    "narrative_summary": "A slow-paced cinematic reel moving from arrival through the emotional/energetic peak to a closing resolution, built from 10 of 10 candidate images.",
+    "style_guide_used": "cinematic_visual,cinematic_pacing,cinematic_captions,cinematic_transitions"
+  },
+  "remotion_script": {
+    "composition_id": "FotoOwlReel",
+    "tsx_source": "import {AbsoluteFill, Sequence, Img, staticFile, useCurrentFrame, useVideoConfig, interpolate} from 'remotion';\n\nconst SCENES = [{\"scene_id\": \"scene_01\", \"image_id\": \"img_07_first_kiss\", \"order\": 0, \"start_time\": 0.0, \"duration\": 7.0, \"caption\": \"Img 07 First Kiss\", \"transition_in\": \"cut\", \"transition_out\": \"cut\", \"camera_movement\": \"slow_zoom_in\", \"narrative_beat\": \"arrival\"}, {\"scene_id\": \"scene_02\", \"image_id\": \"img_08_crowd_cheer\", \"order\": 1, \"start_time\": 7.0, \"duration\": 7.0, \"caption\": \"Img 08 Crowd Cheer\", \"transition_in\": \"fade\", \"transition_out\": \"cut\", \"camera_movement\": \"static\", \"narrative_beat\": \"build\"}, {\"scene_id\": \"scene_03\", \"image_id\": \"img_06_ring_exchange\", \"order\": 2, \"start_time\": 14.0, \"duration\": 7.0, \"caption\": \"Img 06 Ring Exchange\", \"transition_in\": \"fade\", \"transition_out\": \"cut\", \"camera_movement\": \"slow_zoom_in\", \"narrative_beat\": \"climax\"}, {\"scene_id\": \"scene_04\", \"image_id\": \"img_05_vows_closeup\", \"order\": 3, \"start_time\": 21.0, \"duration\": 7.0, \"caption\": \"Img 05 Vows Closeup\", \"transition_in\": \"cut\", \"transition_out\": \"fade\", \"camera_movement\": \"slow_zoom_out\", \"narrative_beat\": \"release\"}, {\"scene_id\": \"scene_05\", \"image_id\": \"img_10_candid_laugh\", \"order\": 4, \"start_time\": 28.0, \"duration\": 7.0, \"caption\": \"Img 10 Candid Laugh\", \"transition_in\": \"cut\", \"transition_out\": \"cut\", \"camera_movement\": \"slow_zoom_out\", \"narrative_beat\": \"resolution\"}, {\"scene_id\": \"scene_06\", \"image_id\": \"img_09_dance_floor\", \"order\": 5, \"start_time\": 35.0, \"duration\": 7.0, \"caption\": \"Img 09 Dance Floor\", \"transition_in\": \"fade\", \"transition_out\": \"cut\", \"camera_movement\": \"slow_zoom_out\", \"narrative_beat\": \"epilogue\"}, {\"scene_id\": \"scene_07\", \"image_id\": \"img_12_group_photo\", \"order\": 6, \"start_time\": 42.0, \"duration\": 5.0, \"caption\": \"Img 12 Group Photo\", \"transition_in\": \"fade\", \"transition_out\": \"cut\", \"camera_movement\": \"slow_zoom_in\", \"narrative_beat\": \"epilogue\"}, {\"scene_id\": \"scene_08\", \"image_id\": \"img_01_entrance\", \"order\": 7, \"start_time\": 47.0, \"duration\": 5.0, \"caption\": \"Img 01 Entrance\", \"transition_in\": \"fade\", \"transition_out\": \"cut\", \"camera_movement\": \"slow_zoom_in\", \"narrative_beat\": \"epilogue\"}, {\"scene_id\": \"scene_09\", \"image_id\": \"img_03_couple_walk\", \"order\": 8, \"start_time\": 52.0, \"duration\": 5.0, \"caption\": \"Img 03 Couple Walk\", \"transition_in\": \"cut\", \"transition_out\": \"fade\", \"camera_movement\": \"slow_zoom_out\", \"narrative_beat\": \"epilogue\"}, {\"scene_id\": \"scene_10\", \"image_id\": \"img_04_ceremony_wide\", \"order\": 9, \"start_time\": 57.0, \"duration\": 5.0, \"caption\": \"Img 04 Ceremony Wide\", \"transition_in\": \"cut\", \"transition_out\": \"cut\", \"camera_movement\": \"slow_zoom_in\", \"narrative_beat\": \"epilogue\"}];\n\nconst CaptionOverlay: React.FC<{caption: string | null}> = ({caption}) => {\n  if (!caption) return null;\n  return (\n    <div style={{position: 'absolute', bottom: 80, width: '100%', textAlign: 'center',\n                  color: 'white', fontSize: 48, fontFamily: 'sans-serif',\n                  textShadow: '0 2px 8px rgba(0,0,0,0.6)'}}>\n      {caption}\n    </div>\n  );\n};\n\nexport const FotoOwlReel: React.FC = () => {\n  const {fps} = useVideoConfig();\n  return (\n    <AbsoluteFill style={{backgroundColor: 'black'}}>\n      {SCENES.map((scene, i) => (\n        <Sequence\n          key={scene.scene_id}\n          from={Math.round(scene.start_time * fps)}\n          durationInFrames={Math.round(scene.duration * fps)}\n        >\n          <Img src={staticFile(`${scene.image_id}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />\n          <CaptionOverlay caption={scene.caption} />\n        </Sequence>\n      ))}\n    </AbsoluteFill>\n  );\n};\n",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "duration_in_frames": 1860,
+    "remotion_snippets_used": [
+      "remotion_caption_overlay",
+      "remotion_interpolate_fade",
+      "remotion_slide_transition",
+      "remotion_wipe_transition"
+    ]
+  },
+  "last_fix_instruction": null,
+  "compile_result": {
+    "success": true,
+    "errors": [],
+    "raw_stdout": "{\"success\":true,\"errors\":[]}",
+    "raw_stderr": ""
+  },
+  "retry_count": 0,
+  "render_result": {
+    "attempted": false,
+    "success": false,
+    "output_path": null,
+    "log_excerpt": null,
+    "skipped_reason": "FOTOOWL_ATTEMPT_RENDER is not set. Compilation succeeded and the composition was written to disk; actual `remotion render` was skipped (see README for how to enable it -- requires a full Remotion + headless Chromium toolchain)."
+  },
+  "status": "compiled_no_render",
+  "failure_report": null
+}

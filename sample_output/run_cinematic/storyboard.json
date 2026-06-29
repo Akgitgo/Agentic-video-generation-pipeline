@@ -1,0 +1,127 @@
+{
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "image_id": "img_06_ring_exchange",
+      "order": 0,
+      "start_time": 0.0,
+      "duration": 7.0,
+      "caption": "Img 06 Ring Exchange",
+      "transition_in": "cut",
+      "transition_out": "fade",
+      "camera_movement": "slow_zoom_out",
+      "narrative_beat": "arrival"
+    },
+    {
+      "scene_id": "scene_02",
+      "image_id": "img_07_first_kiss",
+      "order": 1,
+      "start_time": 7.0,
+      "duration": 7.0,
+      "caption": "Img 07 First Kiss",
+      "transition_in": "fade",
+      "transition_out": "fade",
+      "camera_movement": "slow_zoom_out",
+      "narrative_beat": "build"
+    },
+    {
+      "scene_id": "scene_03",
+      "image_id": "img_09_dance_floor",
+      "order": 2,
+      "start_time": 14.0,
+      "duration": 7.0,
+      "caption": "Img 09 Dance Floor",
+      "transition_in": "fade",
+      "transition_out": "cut",
+      "camera_movement": "slow_zoom_out",
+      "narrative_beat": "climax"
+    },
+    {
+      "scene_id": "scene_04",
+      "image_id": "img_08_crowd_cheer",
+      "order": 3,
+      "start_time": 21.0,
+      "duration": 7.0,
+      "caption": "Img 08 Crowd Cheer",
+      "transition_in": "fade",
+      "transition_out": "cut",
+      "camera_movement": "slow_zoom_in",
+      "narrative_beat": "release"
+    },
+    {
+      "scene_id": "scene_05",
+      "image_id": "img_05_vows_closeup",
+      "order": 4,
+      "start_time": 28.0,
+      "duration": 7.0,
+      "caption": "Img 05 Vows Closeup",
+      "transition_in": "cut",
+      "transition_out": "fade",
+      "camera_movement": "slow_zoom_in",
+      "narrative_beat": "resolution"
+    },
+    {
+      "scene_id": "scene_06",
+      "image_id": "img_10_candid_laugh",
+      "order": 5,
+      "start_time": 35.0,
+      "duration": 7.0,
+      "caption": "Img 10 Candid Laugh",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "camera_movement": "slow_zoom_out",
+      "narrative_beat": "epilogue"
+    },
+    {
+      "scene_id": "scene_07",
+      "image_id": "img_01_entrance",
+      "order": 6,
+      "start_time": 42.0,
+      "duration": 5.0,
+      "caption": "Img 01 Entrance",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "camera_movement": "static",
+      "narrative_beat": "epilogue"
+    },
+    {
+      "scene_id": "scene_08",
+      "image_id": "img_02_decor_detail",
+      "order": 7,
+      "start_time": 47.0,
+      "duration": 5.0,
+      "caption": "Img 02 Decor Detail",
+      "transition_in": "fade",
+      "transition_out": "cut",
+      "camera_movement": "static",
+      "narrative_beat": "epilogue"
+    },
+    {
+      "scene_id": "scene_09",
+      "image_id": "img_03_couple_walk",
+      "order": 8,
+      "start_time": 52.0,
+      "duration": 5.0,
+      "caption": "Img 03 Couple Walk",
+      "transition_in": "fade",
+      "transition_out": "fade",
+      "camera_movement": "slow_zoom_out",
+      "narrative_beat": "epilogue"
+    },
+    {
+      "scene_id": "scene_10",
+      "image_id": "img_04_ceremony_wide",
+      "order": 9,
+      "start_time": 57.0,
+      "duration": 5.0,
+      "caption": "Img 04 Ceremony Wide",
+      "transition_in": "cut",
+      "transition_out": "fade",
+      "camera_movement": "slow_zoom_out",
+      "narrative_beat": "epilogue"
+    }
+  ],
+  "total_duration": 62.0,
+  "narrative_summary": "A slow-paced cinematic reel moving from arrival through the emotional/energetic peak to a closing resolution, built from 10 of 10 candidate images.",
+  "style_guide_used": "cinematic_visual,cinematic_pacing,cinematic_captions,cinematic_transitions"
+}

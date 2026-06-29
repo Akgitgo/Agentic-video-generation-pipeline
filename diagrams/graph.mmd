@@ -1,0 +1,16 @@
+flowchart TD
+    START([START]) --> A[intent_parser]
+    A --> B[image_analyser]
+    B --> C[storyboard_writer]
+    C --> D[script_generator]
+    D --> E[compiler_fixer]
+    E -- "compile success" --> F[renderer]
+    E -- "compile fail, retries remain" --> D
+    E -- "compile fail, retries exhausted" --> G[failure_report]
+    F --> END1([END])
+    G --> END2([END])
+
+    classDef agent fill:#2b2d42,color:#fff,stroke:#8d99ae,stroke-width:1px;
+    classDef terminal fill:#ef233c,color:#fff,stroke:#d90429;
+    class A,B,C,D,E,F agent;
+    class G terminal;

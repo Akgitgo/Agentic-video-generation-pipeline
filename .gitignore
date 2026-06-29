@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.env
+src/rag/chroma_db/
+src/rag/artifacts/
+remotion/node_modules/
+remotion/out/
+*.egg-info/

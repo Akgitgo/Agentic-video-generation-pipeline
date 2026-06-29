@@ -1,0 +1,17 @@
+{
+  "name": "fotoowl-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.ts FotoOwlReel out/FotoOwlReel.mp4"
+  },
+  "dependencies": {
+    "remotion": "4.0.286",
+    "@remotion/cli": "4.0.286",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3"
+  }
+}

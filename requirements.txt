@@ -1,0 +1,15 @@
+# Core pipeline
+langgraph==1.2.6
+pydantic==2.13.4
+chromadb==1.5.9
+scikit-learn==1.8.0
+numpy==2.4.4
+pillow==12.1.1
+
+# Testing
+pytest==9.1.1
+pytest-mock==3.15.1
+
+# Real-mode LLM providers (only needed if FOTOOWL_LLM_MODE=real)
+google-genai>=1.0.0
+openai>=1.50.0
